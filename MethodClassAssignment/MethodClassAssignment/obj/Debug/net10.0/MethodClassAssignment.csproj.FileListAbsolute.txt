@@ -1,0 +1,16 @@
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\bin\Debug\net10.0\MethodClassAssignment.exe
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\bin\Debug\net10.0\MethodClassAssignment.deps.json
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\bin\Debug\net10.0\MethodClassAssignment.runtimeconfig.json
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\bin\Debug\net10.0\MethodClassAssignment.runtimeconfig.dev.json
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\bin\Debug\net10.0\MethodClassAssignment.dll
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\bin\Debug\net10.0\MethodClassAssignment.pdb
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodClassAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodClassAssignment.AssemblyInfoInputs.cache
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodClassAssignment.AssemblyInfo.cs
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodClassAssignment.csproj.CoreCompileInputs.cache
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodClassAssignment.dll
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\refint\MethodClassAssignment.dll
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodClassAssignment.pdb
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodClassAssignment.genruntimeconfig.cache
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\ref\MethodClassAssignment.dll
+C:\Users\BEN\Desktop\MethodClassAssignment\MethodClassAssignment\MethodClassAssignment\obj\Debug\net10.0\MethodCl.1933325E.Up2Date
